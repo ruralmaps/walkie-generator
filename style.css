@@ -1,0 +1,27 @@
+* {
+  font-family: sans-serif;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+}
+button {
+  all: unset;
+  cursor: pointer;
+  background-color: #8C2F07;
+  color: #FFFCE5;
+  padding: 8px 16px;
+  border-radius: 20px;
+  box-shadow: 5px 5px 5px #D9D9D9;
+  transition-property: background-color, color;
+  transition-duration: 400ms;
+}
+
+button:hover {
+  background-color: #FFFCE5;
+  color: #8C2F07;
+}
